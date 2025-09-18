@@ -1,0 +1,31 @@
+.icons{
+    text-align: center;
+}
+.icons a{
+    text-decoration: none;
+    margin-right: 20px;
+}
+.fa-notdog-duo.fa-solid.fa-house.fa-2xl{
+    color: hsl(0, 4%, 44%);
+}
+.fa-notdog-duo.fa-solid.fa-house.fa-2xl:hover{
+    color: hsl(0, 6%, 60%);
+}
+.fa-brands.fa-twitter.fa-2xl{
+    color: hsl(203, 89%, 53%);
+}
+.fa-brands.fa-twitter.fa-2xl:hover{
+    color: hsl(203, 100%, 57%);
+}
+.fa-brands.fa-youtube.fa-2xl{
+    color: hsl(0, 100%, 50%);
+}
+.fa-brands.fa-youtube.fa-2xl:hover{
+    color: hsl(0, 95%, 61%);
+}
+.fa-brands.fa-tiktok.fa-2xl{
+    color: hsl(0, 0%, 0%);
+}
+.fa-brands.fa-tiktok.fa-2xl:hover{
+    color: hsl(0, 0%, 30%);
+}
